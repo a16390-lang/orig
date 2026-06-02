@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Curso Profissional de Programador/a de Informática | Escola Secundária Pinheiro e Rosa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#003B7A;
+--secondary:#0057B8;
+--accent:#FFB400;
+--light:#F8FAFC;
+--dark:#0F172A;
+--text:#64748B;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+background:#fff;
+color:var(--text);
+}
+
+.container{
+width:min(1200px,90%);
+margin:auto;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo img{
+height:80px;
+width:auto;
+}
+
+.menu{
+display:flex;
+gap:30px;
+}
+
+.menu a{
+text-decoration:none;
+color:#111;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,43,91,.85),rgba(0,43,91,.85)),
+url("images/programacao-bg.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{max-width:900px;}
+
+.hero-logo{
+width:220px;
+height:auto;
+margin-bottom:20px;
+display:block;
+margin-left:auto;
+margin-right:auto;
+}
+
+.badge{
+display:inline-block;
+padding:10px 20px;
+background:var(--accent);
+color:black;
+border-radius:50px;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.hero h1{font-size:4rem;margin-bottom:20px;}
+.hero p{font-size:1.2rem;margin-bottom:35px;}
+
+.btn{
+display:inline-block;
+padding:18px 40px;
+background:var(--accent);
+color:black;
+text-decoration:none;
+font-weight:700;
+border-radius:12px;
+transition:.3s;
+}
+
+.btn:hover{transform:translateY(-3px);}
+
+/* resto do teu CSS continua igual... */
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">
+<img src="logo AEPROSA_MINEDU.png" alt="Logo">
+</div>
+
+<div class="menu">
+<a href="#curso">Curso</a>
+<a href="#formacao">Formação</a>
+<a href="#curricular">Plano Curricular</a>
+<a href="#inscricao">Inscrição</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+
+<!-- 🔥 TUA LOGO NOVA -->
+<img src="logo do curso.png" alt="Logo do curso" class="hero-logo">
+
+<span class="badge">Curso Profissional | Nível 4</span>
+<h1>Programador/a de Informática</h1>
+<p>Curso Profissional que te prepara para tecnologia, programação e futuro académico.</p>
+<a href="#inscricao" class="btn">INSCREVA-TE JÁ</a>
+
+</div>
+</section>
+
+</body>
+</html>
